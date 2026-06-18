@@ -1,0 +1,28 @@
+have user input a positive number
+  if a zero value is not input, repeat question until zero value is input
+of all the numbers input, output the largest that was entered
+
+
+ask the user to input their name
+save input as variable called "first_name"
+print "first_name" alongside "Hello, World"
+
+
+print any integer
+repeat this multiple times
+average all the integers and print the arithmetic average
+
+
+request user input a grocery list
+alphabetize the items on the list
+print the items yet to buy
+
+
+ask user to input an integer
+save integer as variable "X'
+ask user to input a second integer
+save second integer as "Y"
+Add X and Y together, save as "S"
+Divide S in half, save as "A"
+Multiple X and Y, save as "P"
+Print "S", "A", "P"
